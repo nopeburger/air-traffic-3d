@@ -1,0 +1,23 @@
+/* Place picker floating over the map. */
+.at-place-toggle, .at-place-panel { position: fixed; z-index: 2147483000; font: 12px/1.4 ui-monospace, 'Cascadia Mono', Consolas, monospace; letter-spacing: .08em; color: #d6f6ff; }
+.at-place-toggle { top: 14px; right: 14px; max-width: min(46vw, 320px); padding: 8px 12px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; text-transform: uppercase; cursor: pointer;
+  background: rgba(5, 12, 20, .86); border: 1px solid rgba(47, 230, 255, .45); backdrop-filter: blur(6px); }
+.at-place-toggle:hover, .at-place-toggle:focus-visible { border-color: #2fe6ff; outline: none; }
+.at-place-toggle span { overflow: hidden; text-overflow: ellipsis; }
+.at-place-panel { top: 54px; right: 14px; width: min(340px, calc(100vw - 28px)); max-height: calc(100vh - 70px); overflow: auto; padding: 14px; display: grid; gap: 10px;
+  background: rgba(5, 12, 20, .95); border: 1px solid rgba(47, 230, 255, .45); border-top: 2px solid #2fe6ff; backdrop-filter: blur(8px); }
+.at-place-panel[hidden] { display: none; }
+.at-place-panel h3 { margin: 0; font-size: 11px; letter-spacing: .24em; color: #2fe6ff; }
+.at-place-panel input[type=search], .at-place-panel select { width: 100%; box-sizing: border-box; padding: 8px 10px; font: inherit; color: inherit; background: #07101a; border: 1px solid rgba(47, 230, 255, .35); }
+.at-place-panel input[type=search]:focus, .at-place-panel select:focus { outline: 2px solid #2fe6ff; outline-offset: 1px; }
+.at-place-panel button { padding: 7px 10px; font: inherit; letter-spacing: .06em; text-align: left; color: inherit; background: rgba(47, 230, 255, .08); border: 1px solid rgba(47, 230, 255, .3); cursor: pointer; }
+.at-place-panel button:hover, .at-place-panel button:focus-visible { background: rgba(47, 230, 255, .22); outline: none; border-color: #2fe6ff; }
+.at-results { margin: 0; padding: 0; list-style: none; display: grid; gap: 4px; }
+.at-results li button { width: 100%; }
+.at-none { color: #7fa6b3; padding: 4px 2px; }
+.at-presets { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; }
+.at-presets button { text-align: center; padding: 6px 4px; font-size: 11px; }
+.at-row { display: grid; grid-template-columns: auto 1fr; gap: 8px; align-items: center; }
+.at-row input[type=checkbox] { accent-color: #2fe6ff; }
+.at-note { margin: 0; font-size: 10px; letter-spacing: .03em; color: #7fa6b3; }
+@media (max-width: 640px) { .at-place-toggle { top: 8px; right: 8px; } .at-place-panel { top: 46px; right: 8px; } }

@@ -1,0 +1,7 @@
+name = "air-traffic-feed"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+
+[vars]
+# Pages allowed to use this proxy, comma separated. Add your own site's origin.
+ALLOWED_ORIGINS = "https://nopeburger.github.io"
